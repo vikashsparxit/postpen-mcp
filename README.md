@@ -58,7 +58,7 @@ Add a custom connector and paste `https://mcp.postpen.ai`, then sign in to PostP
 | `save_draft` | Create or update a draft for one or more networks |
 | `create_upload` | Get an upload URL for an image, video or PDF |
 | `schedule_post` | Schedule a saved draft for a future time |
-| `unschedule_post` | Move a scheduled post back to drafts |
+| `unschedule_post` | Move a scheduled post back to drafts (requires confirmation) |
 | `publish_now` | Publish a saved post to its networks now (requires confirmation) |
 | `delete_draft` | Permanently delete an unpublished draft (requires confirmation) |
 | `list_comments` | List comments on a published LinkedIn company page post |
