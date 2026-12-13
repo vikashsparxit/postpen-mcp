@@ -1,0 +1,10 @@
+{
+  "name": "postpen",
+  "version": "1.1.0",
+  "description": "Schedule and publish posts to LinkedIn, X, Facebook, Instagram, Threads and YouTube from AI agents.",
+  "mcpServers": {
+    "postpen": {
+      "httpUrl": "https://mcp.postpen.ai"
+    }
+  }
+}

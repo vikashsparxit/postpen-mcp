@@ -1,0 +1,21 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ai.postpen/postpen",
+  "description": "Schedule and publish posts to LinkedIn, X, Facebook, Instagram, Threads and YouTube from AI agents.",
+  "title": "PostPen",
+  "version": "1.1.0",
+  "websiteUrl": "https://postpen.ai",
+  "icons": [
+    {
+      "src": "https://app.postpen.ai/icons/App-Icon.png",
+      "mimeType": "image/png",
+      "sizes": ["600x600"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.postpen.ai"
+    }
+  ]
+}

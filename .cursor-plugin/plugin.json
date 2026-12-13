@@ -2,7 +2,7 @@
   "name": "postpen",
   "displayName": "PostPen",
   "version": "1.0.0",
-  "description": "Schedule and publish LinkedIn posts from your AI agent through PostPen.",
+  "description": "Schedule and publish posts to LinkedIn, X, Facebook, Instagram, Threads and YouTube from your AI agent through PostPen.",
   "author": {
     "name": "Sparx IT Solutions Private Limited",
     "email": "hello@postpen.ai"
@@ -10,6 +10,6 @@
   "homepage": "https://postpen.ai",
   "repository": "https://github.com/vikashsparxit/postpen-mcp",
   "license": "MIT",
-  "keywords": ["mcp", "linkedin", "social-media", "scheduling", "postpen"],
+  "keywords": ["mcp", "linkedin", "x", "twitter", "facebook", "instagram", "threads", "youtube", "social-media", "scheduling", "postpen"],
   "logo": "logo.png"
 }
